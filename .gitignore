@@ -1,0 +1,6 @@
+/formalization/.lake/
+/formalization/.codex/
+/paper/*.aux
+/paper/*.log
+/paper/*.out
+/paper/*.synctex.gz

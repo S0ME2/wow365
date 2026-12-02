@@ -1,0 +1,22 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Wow365.conjecture365",
+    "Wow365.stronger",
+    "Wow365.stronger_eq_iff",
+    "Wow365.coefficient_optimal",
+    "Wow365.additive_optimal",
+    "Wow365.totalDominating_bound_with_selected_degrees",
+    "Wow365.degree_one_or_two_of_totalDominating_eq",
+    "Wow365.card_le_twice_isolatedSupports_of_totalDominating_eq",
+    "Wow365.armTree_isTree",
+    "Wow365.armTree_measurements",
+    "Wow365.armAdjacent_irrefl"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

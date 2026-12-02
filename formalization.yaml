@@ -1,0 +1,71 @@
+version: v0.4
+project:
+  name: "Written on the Wall II #365"
+  description: >-
+    A lower bound on the total domination number of a finite tree in terms of
+    isolated support vertices and edges between degree-two vertices, with a
+    strengthened constant, equality characterization, sharpness, and a
+    refinement for arbitrary total dominating sets.
+  authors: [Akmal Bakhodirov]
+  responsible_maintainers: [Akmal Bakhodirov]
+  license: Apache-2.0
+classification:
+  arxiv: [math.CO]
+  msc2020: ["05C69", "05C05"]
+sources:
+  - title: Written on the Wall II, Conjecture 365
+    type: web discussion
+    location: https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/conjectures.json
+    relationship: formalizes
+    note: "Entry 365, announced 2009-02-18. The accompanying bounds and sharpness results are from the supplied Lean development."
+  - title: A sharp bound on total domination in trees
+    type: paper
+    location: paper/wow365.pdf
+    relationship: formalizes
+    note: Companion manuscript for the strengthened results and their proofs.
+  - title: Written on the Wall II, Definitions
+    location: https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/definitions.json
+    relationship: background
+  - title: Graffiti.pc on the total domination number of a tree
+    type: paper
+    location: https://math1um.github.io/Research/r05.pdf
+    relationship: background
+    note: "Congressus Numerantium 195 (2009), 5–18."
+  - title: On total domination and support vertices of a tree
+    type: paper
+    location: https://math1um.github.io/Research/r08.pdf
+    relationship: background
+    note: "AKCE International Journal of Graphs and Combinatorics 7 (2010), 85–95."
+  - title: Formal Conjectures, SimpleGraph domination module
+    location: https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjecturesForMathlib/Combinatorics/SimpleGraph/Domination.lean
+    relationship: background
+    note: The supplied README credits this module for the total domination formulation.
+status:
+  scope: >-
+    Finite simple trees. The headline rational inequalities and equality
+    theorem assume at least three vertices. The counting refinement is stated
+    for total dominating sets in trees. Sharpness excludes real increases at
+    the fixed parameters stated in the corresponding theorems.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+automation:
+  methods:
+    - method: agent
+      framework: Codex
+      tool_setup: Lean and Lake, shell, and Python
+  notes: >-
+    The results were developed in collaboration with generative AI, which
+    assisted mathematical exploration, proof development and Lean formalization.
+    Codex also prepared the registry files and ran verification.
+fidelity:
+  divergences: >-
+    The Challenge represents the published inequality over the rationals on a
+    finite vertex type. It uses unordered edges and the minimum cardinality
+    definition of total domination. Equality is for the rational strengthened
+    bound before rounding. The manuscript states two direct consequences
+    concerning non-isolated supports and rounding without separate
+    Comparator declarations.
+review:
+  status: "No human review documented"
+  notes: "The manuscript arguments and Lean statements were compared during agent-assisted preparation."
